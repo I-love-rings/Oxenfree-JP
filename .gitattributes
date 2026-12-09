@@ -1,0 +1,4 @@
+* text=auto
+dist/** -text
+fonts/** -text
+*.bat text eol=crlf
